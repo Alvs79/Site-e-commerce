@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vestfy - Cadastro</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+<header>
+  <a class="logoVest" href="index.html">VESTFY</a>
+  <nav>
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="quem-somos.html">Quem somos</a></li>
+      <li><a href="produtos.html">Produtos</a></li>
+      <li><a href="pedidos.html">Carrinho</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="cadastro.html" class="active">Cadastro</a></li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <div class="search-box">
+      <input type="text" placeholder="Buscar...">
+      <button><span class="material-icons">search</span></button>
+    </div>
+    <span class="material-icons icon">shopping_cart</span>
+    <span class="material-icons icon">account_circle</span>
+  </div>
+</header>
+<main class="container">
+  <h2>Cadastro</h2>
+  <form>
+    <label for="nome">Nome completo</label>
+    <input id="nome" type="text" placeholder="Nome completo" required>
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="Email" required>
+    <label for="senha">Senha</label>
+    <input id="senha" type="password" placeholder="Senha" required>
+    <label for="endereco">Endereço</label>
+    <input id="endereco" type="text" placeholder="Endereço" required>
+    <button type="submit">Cadastrar</button>
+  </form>
+</main>
+<footer>
+  <p>© 2025 Vestfy - Todos os direitos reservados.</p>
+</footer>
+</body>
+</html>
